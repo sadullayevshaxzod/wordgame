@@ -1,0 +1,18 @@
+{
+  "backend_tests_passed": 17,
+  "frontend_tests_passed": 7,
+  "fresh_database_migrations_and_seed": "passed",
+  "upgrade_preserves_staff_password": "passed",
+  "inactive_rows_removed": "passed",
+  "seed_rerun_preserves_existing_data": "passed",
+  "migration_drift": "none",
+  "django_check_deploy_warnings": 0,
+  "all_words_game_total": 3851,
+  "all_words_game_build_seconds": 0.996,
+  "pip_audit_known_vulnerabilities": 0,
+  "npm_audit_known_vulnerabilities": 0,
+  "frontend_production_build": "passed",
+  "visual_browser_test": "not_completed: local Chromium sandbox unavailable; DOM interaction tests passed",
+  "docker_nginx_runtime": "not_run: no Docker or Nginx executable; configuration provided",
+  "live_ai_generation": "not_run: no provider API key supplied"
+}

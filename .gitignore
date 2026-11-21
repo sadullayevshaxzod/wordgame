@@ -1,0 +1,40 @@
+# Maxfiy sozlamalar
+.env
+.env.*
+!.env.example
+
+# Python virtual muhiti
+venv/
+.venv/
+env/
+
+# Python vaqtinchalik fayllari
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Mahalliy baza va zaxiralar
+*.sqlite3
+*.sqlite3-*
+backups/
+*.log
+
+# Yig‘ilgan Django static fayllari
+staticfiles/
+
+# Frontend
+node_modules/
+dist/
+.vite/
+coverage/
+*.tsbuildinfo
+
+# Muharrirlar
+.vscode/
+.idea/
+
+# Operatsion tizim
+.DS_Store
+Thumbs.db

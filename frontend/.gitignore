@@ -1,0 +1,15 @@
+node_modules/
+dist/
+venv/
+.venv/
+.vscode/
+.vite/
+coverage/
+*.tsbuildinfo
+*.log
+.env
+.env.*
+!.env.example
+.qa-backend.json
+tsconfig.tsbuildinfo
+public/qa-guide/
